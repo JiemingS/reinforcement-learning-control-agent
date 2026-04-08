@@ -22,10 +22,10 @@ An end-to-end reinforcement learning project implementing an **online Actor-Crit
 ## 🎬 Demo
 
 ### CartPole (Solved)
-![CartPole Demo](results/cartpole.gif)
+![CartPole Demo](videos/cartpole_v1-episode-0.gif)
 
 ### MountainCar
-![MountainCar Demo](results/mountaincar.gif)
+![MountainCar Demo](videos/mountaincar_v0-episode-0.gif)
 
 ---
 
