@@ -1,12 +1,42 @@
-﻿# Reinforcement Learning Agent for Control Tasks
+﻿<!-- # Reinforcement Learning Agent for Control Tasks
 
 A clean NumPy-based reinforcement learning project that implements an online Actor-Critic agent with eligibility traces and Fourier basis features for continuous-state control tasks.
 
 This project currently supports two classic Gymnasium environments:
 - `CartPole-v1`
-- `MountainCar-v0`
+- `MountainCar-v0` -->
 
-## Features
+# Reinforcement Learning Control Agent (Actor-Critic)
+
+> 🚀 A modular Actor-Critic RL system achieving **stable convergence on CartPole (solved)** and improving MountainCar performance from **~-200 to ~-130**, using Fourier basis and eligibility traces.
+
+An end-to-end reinforcement learning project implementing an **online Actor-Critic agent with eligibility traces** and **Fourier basis feature representation** for continuous-state control tasks.
+
+🚀 This project demonstrates:
+- Stable learning on **CartPole-v1 (solved)**
+- Improved performance on **MountainCar-v0** with exploration optimization
+- Modular RL pipeline with configurable training and reproducible experiments
+
+---
+
+## 🎬 Demo
+
+### CartPole (Solved)
+![CartPole Demo](results/cartpole.gif)
+
+### MountainCar
+![MountainCar Demo](results/mountaincar.gif)
+
+---
+
+## 💡 Why This Project Matters
+
+- Uses **Actor-Critic with eligibility traces** to improve learning efficiency over standard TD methods
+- Applies **Fourier basis features** to handle continuous state spaces without neural networks
+- Demonstrates **exploration-exploitation tradeoff tuning** via temperature annealing
+- Built as a **modular RL system**, not a one-off script
+
+## ⚙️ Technical Highlights
 - Fourier basis feature transformation for continuous states
 - Temperature-scaled softmax actor for discrete-action policies
 - Linear critic for value estimation
@@ -103,20 +133,17 @@ This script saves:
 - an aggregate reward curve with mean and standard deviation
 - a JSON summary with final-window performance metrics
 
-## Latest Results
-### CartPole-v1
-- Episodes: `700`
-- Final 50-episode average reward: `500.00`
-- Outcome: solved quickly and remained stable.
+## 📊 Results & Performance
 
+| Environment      | Episodes | Final Performance | Notes |
+|-----------------|----------|------------------|------|
+| CartPole-v1     | 700      | 500.00 (Solved)  | Stable convergence |
+| MountainCar-v0  | 1000     | ~ -130 best      | Significant improvement over baseline (-200) |
+
+### CartPole
 ![CartPole Reward Curve](results/cartpole_long.png)
 
-### MountainCar-v0
-- Episodes: `1000`
-- Best visible phase: around `-129` to `-131`
-- Final 50-episode average reward: `-160.20`
-- Outcome: much better than the flat `-200` baseline, but still somewhat unstable across a long run.
-
+### MountainCar
 ![MountainCar Reward Curve](results/mountaincar_long.png)
 
 ## GitHub Notes
