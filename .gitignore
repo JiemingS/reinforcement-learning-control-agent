@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+results/*
+!results/cartpole_long.png
+!results/mountaincar_long.png
+!results/mountaincar_best_video.png
+!results/experiment_summary.md
+

@@ -1,0 +1,28 @@
+{
+  "CartPole-v1": {
+    "episodes": 700,
+    "gamma": 0.99,
+    "lambda_actor": 0.8,
+    "lambda_critic": 0.8,
+    "alpha_actor": 0.001,
+    "alpha_critic": 0.005,
+    "temperature": 1.0,
+    "temperature_end": 1.0,
+    "temperature_anneal_episodes": 700,
+    "low": [-4.8, -4.0, -0.41887903, -4.0],
+    "high": [4.8, 4.0, 0.41887903, 4.0]
+  },
+  "MountainCar-v0": {
+    "episodes": 1000,
+    "gamma": 1.0,
+    "lambda_actor": 0.8,
+    "lambda_critic": 0.8,
+    "alpha_actor": 0.01,
+    "alpha_critic": 0.05,
+    "temperature": 3.0,
+    "temperature_end": 1.25,
+    "temperature_anneal_episodes": 700,
+    "low": [-1.2, -0.07],
+    "high": [0.6, 0.07]
+  }
+}
